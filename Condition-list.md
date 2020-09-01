@@ -1,0 +1,1 @@
+This list describes the list of function indexes that conditions in [Script system](https://github.com/Smartkin/twinsanity-editor/wiki/Game's-script-system-(AgentLab)-operations) can use to execute in-game:
