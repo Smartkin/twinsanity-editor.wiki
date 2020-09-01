@@ -1,0 +1,8 @@
+Game's script system also named AgentLab by Traveller's Tales Oxford is a FSM which allows to execute code and change its logic using set conditions and commands. To create script's structure game uses a recursive method to build all the states, conditions and commands. The simplest script structure is usually something like:
+* Main Script - Containing script's name, initial state and amount of states
+* Script State (at least one must be present) - Mainly contains a 16 bit bitfield describing the contents of the state, also contains a script ID if this state is used to call a different a different script
+* Header(Type1) (can be absent) - The purpose is not fully known if present describes an array of bytes and array of floats, their purpose not known yet
+* Coroutine(Type2) (at least one must be present in a Script State) - Contains a 12 bit bitfield describing whether it is enabled, contains a condition and other unknown stuff. Also contains a Script State index to jump to after a condition has been met and the corresponding commands have been executed.
+* Condition(Type3) (can be absent) - Contains an index to a function call which checks a certain condition. UnkShort and 3 UnkFloats are also stored here. Condition functions themselves return a float value.
+* Command(Type4) (can be absent) - Contains a 16 bit bitfield, describes whether a command after this one is present and some other unknown stuff. Contains an index to a fuinction call which can perform various in-game actions, such as play a sound, play an animation and so on. Commands can differ in the amount of arguments they take in.
+
