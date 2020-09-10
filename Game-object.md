@@ -38,7 +38,7 @@ In case of Script slots they represent the scripts that execute on a certain eve
 After reading the slots the game checks if object's header has 0x20000000 flag set which indicates that the object has instance properties stored(likely the default properties if an instance of this object is created).
 The instance properties contain 2 integers and a list of flags, floats and integers.
 Next game checks if object's header has 0x40000000 set which indicates that there are resources that need to be loaded for this object to function.
-First a bitfield is read 4 bytes in size but actually only 7 bits are used. Each bit determines whether a certain resource type
+First a bitfield is read 4 bytes in size but actually only 7 bits are used. Each bit determines a certain resource type
 * 0x1 - Objects
 * 0x2 - OGIs
 * 0x4 - Animations
