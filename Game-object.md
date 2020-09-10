@@ -44,7 +44,7 @@ First a bitfield is read 4 bytes in size but actually only 7 bits are used. Each
 * 0x4 - Animations
 * 0x8 - CodeModels
 * 0x10 - Scripts
-* 0x20 - Unknown (not a single type of this item(In code Section ID 5) is not recorded in a single existing chunk)
+* 0x20 - Unknown (not a single type of this item(In code Section ID 5) is recorded in a single existing chunk)
 * 0x40 - Sounds
 
 After finishing all that the object can contain a little of [AgentLab](https://github.com/Smartkin/twinsanity-editor/wiki/Game's-script-system-(AgentLab)-operations) data specifically Commands(Type4s).
