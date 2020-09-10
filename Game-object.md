@@ -39,13 +39,13 @@ After reading the slots the game checks if object's header has 0x20000000 flag s
 The instance properties contain 2 integers and a list of flags, floats and integers.
 Next game checks if object's header has 0x40000000 set which indicates that there are resources that need to be loaded for this object to function.
 First a bitfield is read 4 bytes in size but actually only 7 bits are used. Each bit determines whether a certain resource type
-0x1 - Objects
-0x2 - OGIs
-0x4 - Animations
-0x8 - CodeModels
-0x10 - Scripts
-0x20 - Unknown (not a single type of this item(In code Section ID 5) is not recorded in a single existing chunk)
-0x40 - Sounds
+* 0x1 - Objects
+* 0x2 - OGIs
+* 0x4 - Animations
+* 0x8 - CodeModels
+* 0x10 - Scripts
+* 0x20 - Unknown (not a single type of this item(In code Section ID 5) is not recorded in a single existing chunk)
+* 0x40 - Sounds
 
 After finishing all that the object can contain a little of [AgentLab](https://github.com/Smartkin/twinsanity-editor/wiki/Game's-script-system-(AgentLab)-operations) data specifically Commands(Type4s).
 First the game reads 4 bytes telling how many commands are to be loaded.
